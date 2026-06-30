@@ -1,0 +1,8 @@
+early distributed miner: 64 workers, 1000 blocks mined in 13s
+winning nonce low byte: min=0 max=63 (= worker id)
+P(bits 6,7 = 0) = 1000/1000 = 100.0000%
+
+# --- 128 workers: low byte spans 0-127, so bit 6 is used and the gap closes ---
+early distributed miner: 128 workers, 500 blocks mined in 13s
+winning nonce low byte: min=0 max=127 (= worker id)
+P(bits 6,7 = 0) = 249/500 = 49.8000%

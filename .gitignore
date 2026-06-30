@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.out
+early_miner
+early_miner_win32
+__pycache__/
+*.pyc
